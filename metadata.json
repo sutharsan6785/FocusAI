@@ -1,0 +1,6 @@
+{
+  "name": "Daymark",
+  "description": "Personal productivity and task management workspace for organizing tasks, schedules, reminders, focus sessions, and AI-guided daily planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
